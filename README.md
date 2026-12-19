@@ -27,6 +27,13 @@ npm run preview
 
 Folder `dist/` siap di-upload ke GitHub Pages, Netlify, atau Vercel.
 
+### Cloudflare Pages
+
+`wrangler.jsonc` sudah menetapkan `pages_build_output_dir: "./dist"`. Di dashboard
+Cloudflare, gunakan **Build command:** `npm run build` dan biarkan **Build output directory**
+diatur oleh file tersebut (bukan `build`). Jika nama proyek Pages Anda bukan `my-porto`,
+ubah nilai `name` di `wrangler.jsonc` sesuai nama proyek di dashboard.
+
 ### SEO
 
 - `index.html` berisi title, description, `robots`, dan Open Graph (termasuk `og-image.png` 1200×630).
